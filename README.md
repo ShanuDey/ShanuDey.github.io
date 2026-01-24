@@ -57,29 +57,6 @@ npm run build
 npm run preview
 ```
 
-## Project Structure
-
-```
-/
-├── public/              # Static assets
-│   ├── images/         # Project and certification images
-│   └── favicon.ico
-├── src/
-│   ├── components/     # Reusable components
-│   │   ├── astro/     # Astro components
-│   │   └── react/     # React components
-│   ├── content/       # Content collections
-│   │   ├── projects/  # Project markdown files
-│   │   ├── experience/# Experience entries
-│   │   └── certifications/# Certifications
-│   ├── data/          # Static data
-│   ├── layouts/       # Page layouts
-│   ├── pages/         # Routes
-│   └── styles/        # Global styles
-├── astro.config.mjs   # Astro configuration
-└── tailwind.config.mjs# Tailwind configuration
-```
-
 ## Deployment
 
 The site is automatically deployed to GitHub Pages when changes are pushed to the `master` branch via GitHub Actions.
@@ -92,13 +69,3 @@ Live site: [https://shanudey.github.io/](https://shanudey.github.io/)
 - Static site generation for instant page loads
 - Optimized images with lazy loading
 - Minimal client-side JavaScript
-
-## License
-
-MIT License - feel free to use this as a template for your own portfolio!
-
-## Contact
-
-- **Email**: shanu.dey.91@gmail.com
-- **LinkedIn**: [linkedin.com/in/shanudey](https://linkedin.com/in/shanudey)
-- **GitHub**: [github.com/ShanuDey](https://github.com/ShanuDey)

@@ -1,0 +1,96 @@
+---
+import DarkModeToggle from '@components/react/DarkModeToggle';
+
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { name: 'Home', path: '/' },
+  { name: 'About', path: '/about' },
+  { name: 'Projects', path: '/projects' },
+  { name: 'Experience', path: '/experience' },
+  { name: 'Skills', path: '/skills' },
+  { name: 'Certifications', path: '/certifications' },
+];
+
+const isActive = (path: string) => {
+  if (path === '/') {
+    return currentPath === path;
+  }
+  return currentPath.startsWith(path);
+};
+---
+
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700">
+  <nav class="container mx-auto px-4 py-4">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="text-xl font-bold text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-500 transition-colors">
+        Shanu Dey
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center gap-6">
+        {navItems.map((item) => (
+          <a
+            href={item.path}
+            class={`font-medium transition-colors ${
+              isActive(item.path)
+                ? 'text-primary-600 dark:text-primary-400'
+                : 'text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400'
+            }`}
+          >
+            {item.name}
+          </a>
+        ))}
+        <DarkModeToggle client:load />
+      </div>
+
+      <!-- Mobile Menu Button & Dark Mode Toggle -->
+      <div class="flex md:hidden items-center gap-4">
+        <DarkModeToggle client:load />
+        <button
+          id="mobile-menu-toggle"
+          class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400"
+          aria-label="Toggle menu"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-gray-200 dark:border-gray-700 pt-4">
+      {navItems.map((item) => (
+        <a
+          href={item.path}
+          class={`block py-2 font-medium transition-colors ${
+            isActive(item.path)
+              ? 'text-primary-600 dark:text-primary-400'
+              : 'text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400'
+          }`}
+        >
+          {item.name}
+        </a>
+      ))}
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Mobile menu toggle
+  const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuToggle?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!mobileMenuToggle?.contains(e.target as Node) && !mobileMenu?.contains(e.target as Node)) {
+      mobileMenu?.classList.add('hidden');
+    }
+  });
+</script>

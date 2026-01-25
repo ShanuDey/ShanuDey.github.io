@@ -11,5 +11,6 @@
       "@data/*": ["src/data/*"],
       "@styles/*": ["src/styles/*"]
     }
-  }
+  },
+  "exclude": ["vitest.config.ts", "test/**/*"]
 }

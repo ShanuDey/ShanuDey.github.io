@@ -6,6 +6,11 @@ export interface SkillCategory {
 
 export const skills: SkillCategory[] = [
   {
+    name: 'AI & Agents',
+    color: 'pink',
+    skills: ['LangGraph', 'MCP', 'Agentic AI', 'RAG', 'MLflow', 'Claude API', 'Databricks'],
+  },
+  {
     name: 'Backend',
     color: 'blue',
     skills: ['Python', 'Django', 'FastAPI', 'Node.js', 'REST APIs', 'GraphQL'],
@@ -27,7 +32,7 @@ export const skills: SkillCategory[] = [
   },
   {
     name: 'Testing & QA',
-    color: 'pink',
+    color: 'yellow',
     skills: ['Pytest', 'Selenium', 'Jest', 'WebdriverIO', 'Cucumber', 'Automation'],
   },
   {

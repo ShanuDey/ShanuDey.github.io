@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import { skills } from '@data/skills';
+import { getCollection } from 'astro:content';
+
+const certifications = await getCollection('certifications');
 
 const colorClasses: { [key: string]: { header: string; pill: string } } = {
   blue: {
@@ -26,6 +29,10 @@ const colorClasses: { [key: string]: { header: string; pill: string } } = {
   indigo: {
     header: 'bg-indigo-600 dark:bg-indigo-500',
     pill: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200',
+  },
+  yellow: {
+    header: 'bg-yellow-600 dark:bg-yellow-500',
+    pill: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200',
   },
 };
 ---
@@ -94,10 +101,10 @@ const colorClasses: { [key: string]: { header: string; pill: string } } = {
         <div class="flex items-center justify-between">
           <div>
             <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-2">
-              AWS Certified
+              {certifications.length} Professional Certifications
             </h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">
-              View my AWS Cloud Practitioner and Developer Associate certifications
+              Claude Certified Architect, Databricks GenAI Engineer, and 2× AWS Certified
             </p>
           </div>
           <a

@@ -1,7 +1,7 @@
 ---
 title: 'AWS Certified Developer - Associate'
 issuer: 'Amazon Web Services'
-issueDate: 2024-03-20
+issueDate: 2025-12-06
 badge: '/images/certifications/aws-dva.png'
 badgeId: '69839d7a-af62-4cd5-896d-1bce1b6fd71a' # Replace with your Credly badge ID from https://www.credly.com/badges/
 credentialUrl: 'https://www.credly.com/badges/69839d7a-af62-4cd5-896d-1bce1b6fd71a' # Replace with your credential URL

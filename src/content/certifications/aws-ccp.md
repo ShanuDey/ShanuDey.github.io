@@ -1,7 +1,7 @@
 ---
 title: 'AWS Certified Cloud Practitioner'
 issuer: 'Amazon Web Services'
-issueDate: 2023-06-15
+issueDate: 2024-05-27
 badge: '/images/certifications/aws-ccp.png'
 badgeId: '6a91deb1-38bd-4461-b9cf-b529aec14fce' # Replace with your Credly badge ID from https://www.credly.com/badges/
 credentialUrl: 'https://www.credly.com/badges/6a91deb1-38bd-4461-b9cf-b529aec14fce' # Replace with your credential URL

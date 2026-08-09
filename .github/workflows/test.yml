@@ -1,10 +1,13 @@
 name: Test
 
 on:
-  push:
   pull_request:
   workflow_call:
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 env:
   BUILD_PATH: "."

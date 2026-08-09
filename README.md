@@ -59,7 +59,7 @@ npm run preview
 
 ## Deployment
 
-The site is automatically deployed to GitHub Pages when changes are pushed to the `master` branch via GitHub Actions.
+The site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch via GitHub Actions.
 
 Live site: [https://shanudey.github.io/](https://shanudey.github.io/)
 

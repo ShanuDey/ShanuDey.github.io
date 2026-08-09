@@ -1,5 +1,6 @@
 ---
 import DarkModeToggle from '@components/react/DarkModeToggle';
+import { isActive } from '../../utils/isActive';
 
 const currentPath = Astro.url.pathname;
 
@@ -11,13 +12,6 @@ const navItems = [
   { name: 'Skills', path: '/skills' },
   { name: 'Certifications', path: '/certifications' },
 ];
-
-const isActive = (path: string) => {
-  if (path === '/') {
-    return currentPath === path;
-  }
-  return currentPath.startsWith(path);
-};
 ---
 
 <header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700">
@@ -34,7 +28,7 @@ const isActive = (path: string) => {
           <a
             href={item.path}
             class={`font-medium transition-colors ${
-              isActive(item.path)
+              isActive(currentPath, item.path)
                 ? 'text-primary-600 dark:text-primary-400'
                 : 'text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400'
             }`}
@@ -66,7 +60,7 @@ const isActive = (path: string) => {
         <a
           href={item.path}
           class={`block py-2 font-medium transition-colors ${
-            isActive(item.path)
+            isActive(currentPath, item.path)
               ? 'text-primary-600 dark:text-primary-400'
               : 'text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400'
           }`}

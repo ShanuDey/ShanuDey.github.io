@@ -7,7 +7,7 @@ const projects = await getCollection('projects');
 const certifications = await getCollection('certifications');
 
 const stats = [
-  { label: 'Years Experience', value: '5+' },
+  { label: 'Years Experience', value: '6+' },
   { label: 'Projects Completed', value: `${projects.length}+` },
   { label: 'Certifications', value: certifications.length.toString() },
   { label: 'Technologies', value: '15+' },
@@ -23,10 +23,10 @@ const stats = [
           Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-purple-600">Shanu Dey</span>
         </h1>
         <h2 class="text-2xl md:text-3xl text-gray-700 dark:text-gray-300 mb-6">
-          Building AI-Powered Systems & Automation
+          Building Production AI Agents
         </h2>
         <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
-          Specializing in LLM integration, generative AI, and cloud automation. Building intelligent systems that leverage AI capabilities for enterprise automation solutions.
+          Multi-agent workflows with LangGraph and MCP, evaluated on MLflow, deployed on Databricks. Claude Certified Architect, Databricks GenAI Engineer, 2× AWS Certified.
         </p>
 
         <!-- Social Links -->
@@ -106,24 +106,12 @@ const stats = [
           <div class="card p-6">
             <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-lg flex items-center justify-center mb-4 mx-auto">
               <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
               </svg>
             </div>
-            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">Full Stack Development</h3>
+            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">AI Agents</h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">
-              Building end-to-end applications with Python, Django, FastAPI, React, and TypeScript
-            </p>
-          </div>
-
-          <div class="card p-6">
-            <div class="w-12 h-12 bg-amber-100 dark:bg-amber-900 rounded-lg flex items-center justify-center mb-4 mx-auto">
-              <svg class="w-6 h-6 text-amber-600 dark:text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">Generative AI</h3>
-            <p class="text-gray-600 dark:text-gray-400 text-sm">
-              Integrating LLMs and building intelligent AI-powered solutions for real-world applications
+              Building multi-agent workflows with LangGraph, MCP servers, and retrieval-grounded RAG systems
             </p>
           </div>
 
@@ -133,9 +121,21 @@ const stats = [
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
               </svg>
             </div>
-            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">Cloud Architecture</h3>
+            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">Databricks & MLflow</h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">
-              Designing and deploying serverless solutions on AWS with Terraform
+              Running agent evaluation, tracing, and data pipelines on Databricks
+            </p>
+          </div>
+
+          <div class="card p-6">
+            <div class="w-12 h-12 bg-green-100 dark:bg-green-900 rounded-lg flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-6 h-6 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">Full-Stack & Cloud</h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm">
+              Shipping Python/React products end to end, plus AWS serverless infrastructure and CI/CD
             </p>
           </div>
         </div>

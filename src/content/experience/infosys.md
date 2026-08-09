@@ -1,5 +1,5 @@
 ---
-company: 'Infosys Ltd'
+company: 'Infosys'
 role: 'Test Engineer (SDET)'
 type: 'work'
 startDate: 2020-09-01
@@ -15,7 +15,7 @@ achievements:
   - 'Conducted performance testing and identified critical bottlenecks, improving application response time by 35%'
   - 'Collaborated with development teams to implement shift-left testing practices'
   - 'Documented testing processes and best practices, training team members on automation frameworks'
-order: 2
+order: 4
 ---
 
 As a Test Engineer at Infosys, I specialized in test automation and quality assurance for large-scale enterprise applications. My role focused on building robust automated testing frameworks and integrating them into the software development lifecycle.
@@ -47,4 +47,4 @@ Gained strong expertise in JavaScript/Node.js ecosystem, test automation tools (
 
 ## Transition to Development
 
-This role provided a strong foundation in software quality and testing, which later informed my transition to full-stack development. The experience of working closely with development teams and understanding application architecture proved invaluable in my current role as a Senior Automation Engineer.
+This role provided a strong foundation in software quality and testing, which later informed my transition to full-stack development.

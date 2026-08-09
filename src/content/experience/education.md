@@ -14,7 +14,7 @@ achievements:
   - 'Participated in technical workshops and hackathons'
   - 'Built multiple hands-on projects combining hardware and software'
   - 'Graduated with comprehensive knowledge of electronics, communication systems, and software development'
-order: 3
+order: 5
 ---
 
 ## Education Background

@@ -148,7 +148,7 @@ open coverage/index.html
 
 ## CI/CD Integration
 
-Tests run automatically on every push to the `master` branch via GitHub Actions:
+Tests run automatically on every push to the `main` branch via GitHub Actions:
 
 1. Tests must pass before the build job runs
 2. Build only proceeds if all tests succeed
